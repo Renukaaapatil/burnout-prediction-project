@@ -1,3 +1,45 @@
+<div align="center">
+  <h1>🔥 Burnout Prediction System</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.9-blue" alt="Python"/>
+    <img src="img.shields.io/badge/ML-Accuracy-85%25-brightgreen" alt="Accuracy"/>
+    <img src="https://img.shields.io/badge/Algorithm-Random%20Forest-orange" alt="Random Forest"/>
+    <img src="https://img.shields.io/badge/UI-Streamlit-red" alt="Streamlit"/>
+  </p>
+</div>
+
+## 📊 Quick Overview for Recruiters
+
+| Metric | Value |
+|--------|-------|
+| 🎯 Prediction Accuracy | **85%** |
+| 📊 Data Points Analyzed | **5000+** |
+| 🤖 Algorithms Used | Random Forest, XGBoost |
+| 📈 Feature Importance | Top 10 burnout factors |
+
+## 🎯 Key Features
+
+- ✅ Predict burnout risk (Low/Medium/High)
+- ✅ Interactive Streamlit dashboard
+- ✅ Personalized recommendations
+- ✅ Real-time predictions
+- ✅ Data visualization
+
+## 🔗 Quick Links
+
+| Link | Purpose |
+|------|---------|
+| [Author GitHub](https://github.com/Renukaaapatil) | Renuka Patil |
+| [LinkedIn](https://linkedin.com/in/renuka-patil-6131b02a9) | Connect |
+
+---
+
+⭐ **Star this repo if you like it!** ⭐
+
+---
+
+*Rest of README continues below...*
+
 # 🧠 Human Cognitive System for Burnout Prediction
 
 A complete supervised machine learning system built with Python + Streamlit
